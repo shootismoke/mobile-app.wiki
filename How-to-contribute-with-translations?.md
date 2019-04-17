@@ -6,17 +6,17 @@ No! You can do the entire translation without any prior knowledge of coding. You
 
 ## Getting Started
 
-#### Step 1. Copy the content of the English translations.
+### Step 1. Copy the content of the English translations.
 
 The English translations are found [on this link](https://github.com/amaurymartiny/shoot-i-smoke/blob/master/App/localization/languages/en.json). They contain all the texts that are present in the application and that need to be translated.
 
 The first step is to copy the content of this file into your clipboard, so that we can paste it in our new language file.
 
-#### Step 2. Create a new language file.
+### Step 2. Create a new language file.
 
 [Create a new language file here.](https://github.com/amaurymartiny/shoot-i-smoke/new/master/App/localization/languages) The file name should be `xx.json`, where `xx` are the 2 letters that represent the [ISO 639-1 Code](https://www.loc.gov/standards/iso639-2/php/code_list.php) of the language. For example, to create a German translation, you should name the file `de.json`.
 
-#### Step 3. Paste the English translation into the new file, and start translating.
+### Step 3. Paste the English translation into the new file, and start translating.
 
 In the online editor, paste the content of the English translations. Then, you can start translating.
 
@@ -30,7 +30,7 @@ The left part of the colon `:`, `"codename_in_code"` represents a small label th
 
 Please make sure to respect the punctuation, capitalization and line breaks (denoted by the `\n` character).
 
-#### Step 4. Submit your translation.
+### Step 4. Submit your translation.
 
 Click on the `Propose new file button` on the button once you have finished translating. Thanks a lot for the effort!
 
